@@ -5,6 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>The Talent School — Hospitality Training &amp; Consulting</title>
 <meta name="description" content="Corporate hospitality training workshops and consulting, specialising in Food &amp; Beverage skills." />
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" />
+<link rel="icon" href="assets/favicon-192.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+<link rel="canonical" href="https://darling-scone-6c1b0c.netlify.app/" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="The Talent School — Hospitality Training &amp; Consulting" />
+<meta property="og:description" content="Corporate hospitality training workshops and consulting, specialising in Food &amp; Beverage skills." />
+<meta property="og:url" content="https://darling-scone-6c1b0c.netlify.app/" />
+<meta property="og:image" content="https://darling-scone-6c1b0c.netlify.app/assets/og-image.png" />
+<meta name="twitter:card" content="summary_large_image" />
 <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -12,7 +22,12 @@
 <header class="site">
   <div class="container">
     <a class="brand" href="index.html">
-      <span class="mark">TS</span>
+      <svg class="logo-mark" viewBox="0 0 100 100" role="img" aria-label="The Talent School">
+        <path d="M20,6 H80 C86,6 90,10 90,16 V46 C90,68 72,84 50,92 C28,84 10,68 10,46 V16 C10,10 14,6 20,6 Z" fill="#1B2A2F" stroke="#B8863A" stroke-width="3"/>
+        <text x="50" y="47" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="34" fill="#F6EFE2">TS</text>
+        <line x1="32" y1="61" x2="68" y2="61" stroke="#B8863A" stroke-width="1.5"/>
+        <rect x="47" y="58" width="6" height="6" fill="#B8863A" transform="rotate(45 50 61)"/>
+      </svg>
       <span class="name">The Talent <span>School</span></span>
     </a>
     <nav class="main">
@@ -40,7 +55,7 @@
   </div>
 </section>
 
-<section class="alt">
+<section class="alt reveal">
   <div class="container">
     <div class="section-head">
       <div class="eyebrow">What we do</div>
@@ -48,7 +63,9 @@
     </div>
     <div class="grid cols-2">
       <div class="card">
-        <div class="icon">🎓</div>
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 8l10 5 10-5-10-5Z"/><path d="M6 10.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-5.5"/><path d="M22 8v6"/></svg>
+        </div>
         <h3>Corporate Training Workshops</h3>
         <p>Practical, hands-on sessions for hotel and restaurant teams — not lecture-style theory.</p>
         <ul>
@@ -59,7 +76,9 @@
         </ul>
       </div>
       <div class="card">
-        <div class="icon">📋</div>
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="4" width="12" height="16" rx="2"/><path d="M9 4V3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v1"/><path d="M9 11h6M9 15h6M9 7h6"/></svg>
+        </div>
         <h3>Hospitality Consulting</h3>
         <p>Diagnostic and design work for teams that want a lasting standard, not a one-off session.</p>
         <ul>
@@ -73,7 +92,7 @@
   </div>
 </section>
 
-<section>
+<section class="reveal">
   <div class="container">
     <div class="section-head">
       <div class="eyebrow">Why Talent School</div>
@@ -92,7 +111,33 @@
   </div>
 </section>
 
-<section class="alt">
+<section class="alt reveal">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Results</div>
+      <h2>A sample engagement</h2>
+    </div>
+    <div class="case-card">
+      <div class="seg">
+        <div class="label">Problem</div>
+        <p>A property's F&amp;B team had inconsistent service standards across shifts, leading to mixed guest feedback.</p>
+      </div>
+      <div class="seg">
+        <div class="label">What we did</div>
+        <p>A two-day on-site audit followed by a tailored service-excellence workshop and a train-the-trainer session for senior staff.</p>
+      </div>
+      <div class="seg result">
+        <div class="label">Result</div>
+        <p>Consistent service sequence adopted across all shifts, with senior staff now running refresher sessions independently.</p>
+      </div>
+    </div>
+    <div class="case-placeholder">
+      Placeholder example above — replace with a real engagement (with the client's permission to name them, or kept anonymous) once you have one to share.
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
   <div class="container">
     <div class="quote-block">
       <p>"Good service isn't a script. It's a set of skills, practised until they're instinct."</p>
@@ -101,7 +146,7 @@
   </div>
 </section>
 
-<section>
+<section class="alt reveal">
   <div class="container">
     <div class="section-head">
       <div class="eyebrow">Follow along</div>
@@ -128,9 +173,10 @@
   </div>
   <div class="container legal-row">
     <div>© <span id="y"></span> The Talent School. All rights reserved.</div>
+    <div><a href="style-guide.html" style="color:#a39d8f;">Brand guide</a></div>
   </div>
 </footer>
 
-<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+<script src="assets/script.js" defer></script>
 </body>
 </html>

@@ -5,6 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>About — The Talent School</title>
 <meta name="description" content="About The Talent School — hospitality training and consulting." />
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" />
+<link rel="icon" href="assets/favicon-192.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+<link rel="canonical" href="https://darling-scone-6c1b0c.netlify.app/about.html" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="About — The Talent School" />
+<meta property="og:description" content="About The Talent School — hospitality training and consulting." />
+<meta property="og:url" content="https://darling-scone-6c1b0c.netlify.app/about.html" />
+<meta property="og:image" content="https://darling-scone-6c1b0c.netlify.app/assets/og-image.png" />
+<meta name="twitter:card" content="summary_large_image" />
 <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -12,7 +22,12 @@
 <header class="site">
   <div class="container">
     <a class="brand" href="index.html">
-      <span class="mark">TS</span>
+      <svg class="logo-mark" viewBox="0 0 100 100" role="img" aria-label="The Talent School">
+        <path d="M20,6 H80 C86,6 90,10 90,16 V46 C90,68 72,84 50,92 C28,84 10,68 10,46 V16 C10,10 14,6 20,6 Z" fill="#1B2A2F" stroke="#B8863A" stroke-width="3"/>
+        <text x="50" y="47" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="34" fill="#F6EFE2">TS</text>
+        <line x1="32" y1="61" x2="68" y2="61" stroke="#B8863A" stroke-width="1.5"/>
+        <rect x="47" y="58" width="6" height="6" fill="#B8863A" transform="rotate(45 50 61)"/>
+      </svg>
       <span class="name">The Talent <span>School</span></span>
     </a>
     <nav class="main">
@@ -37,7 +52,7 @@
   </div>
 </section>
 
-<section>
+<section class="reveal">
   <div class="container">
     <div class="grid cols-2">
       <div>
@@ -70,7 +85,7 @@
   </div>
 </section>
 
-<section class="alt">
+<section class="alt reveal">
   <div class="container">
     <div class="section-head">
       <div class="eyebrow">What guides us</div>
@@ -117,6 +132,6 @@
   </div>
 </footer>
 
-<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+<script src="assets/script.js" defer></script>
 </body>
 </html>

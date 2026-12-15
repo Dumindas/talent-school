@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Brand &amp; Design System — The Talent School</title>
+<meta name="robots" content="noindex" />
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" />
+<link rel="stylesheet" href="style.css" />
+<style>
+  .swatch-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 18px; }
+  .swatch { border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: var(--surface); }
+  .swatch .chip { height: 72px; }
+  .swatch .meta { padding: 12px 14px; }
+  .swatch .meta b { display: block; font-size: 14px; color: var(--navy); }
+  .swatch .meta code { font-size: 12px; color: var(--ink2); }
+  .swatch .meta .use { font-size: 12px; color: var(--ink2); margin-top: 4px; display: block; }
+  .doc-section { margin-bottom: 56px; }
+  .doc-section h2 { border-bottom: 2px solid var(--gold); padding-bottom: 10px; display: inline-block; }
+  .logo-demo-row { display: flex; align-items: center; gap: 32px; flex-wrap: wrap; margin: 20px 0; }
+  .logo-demo-row .box { display: flex; align-items: center; justify-content: center; padding: 20px; border-radius: 12px; }
+  .box.on-light { background: var(--bg); border: 1px solid var(--line); }
+  .box.on-dark { background: var(--navy); }
+  .dont-row { display: flex; gap: 20px; flex-wrap: wrap; margin-top: 10px; }
+  .dont-row .box { position: relative; }
+  .dont-row .box::after { content: "✕"; position: absolute; top: 6px; right: 8px; color: var(--terracotta); font-weight: bold; }
+  .type-row { border-bottom: 1px solid var(--line); padding: 18px 0; display: flex; align-items: baseline; gap: 24px; }
+  .type-row .label { width: 90px; flex-shrink: 0; font-size: 12px; color: var(--ink2); text-transform: uppercase; letter-spacing: 1px; }
+  .icon-demo { display: flex; gap: 28px; flex-wrap: wrap; }
+  .icon-demo .one { text-align: center; }
+  .icon-demo .icon { margin: 0 auto 8px; }
+  code.inline { background: var(--surface); border: 1px solid var(--line); padding: 2px 6px; border-radius: 4px; font-size: 13px; }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="container">
+    <a class="brand" href="index.html">
+      <svg class="logo-mark" viewBox="0 0 100 100" role="img" aria-label="The Talent School">
+        <path d="M20,6 H80 C86,6 90,10 90,16 V46 C90,68 72,84 50,92 C28,84 10,68 10,46 V16 C10,10 14,6 20,6 Z" fill="#1B2A2F" stroke="#B8863A" stroke-width="3"/>
+        <text x="50" y="47" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="34" fill="#F6EFE2">TS</text>
+        <line x1="32" y1="61" x2="68" y2="61" stroke="#B8863A" stroke-width="1.5"/>
+        <rect x="47" y="58" width="6" height="6" fill="#B8863A" transform="rotate(45 50 61)"/>
+      </svg>
+      <span class="name">The Talent <span>School</span></span>
+    </a>
+    <nav class="main"><a href="index.html">← Back to site</a></nav>
+  </div>
+</header>
+
+<section class="hero" style="padding: 50px 0 60px;">
+  <div class="container">
+    <div class="eyebrow">Internal reference — not a public page</div>
+    <h1>Brand &amp; Design System</h1>
+    <p class="lead">
+      The visual language for The Talent School — logo, colour, type and components.
+      Use this when adding new pages, a deck, social posts, or anything else carrying the brand.
+    </p>
+  </div>
+</section>
+
+<div class="container" style="padding-top: 48px;">
+
+  <div class="doc-section">
+    <h2>Logo</h2>
+    <p>
+      A crest mark — fitting for a "School" — paired with the wordmark. The gold border and
+      divider/diamond are the signature details; keep them in Antique Gold, never recoloured.
+    </p>
+    <div class="logo-demo-row">
+      <div class="box on-light"><img src="assets/logo-mark.png" alt="" style="width:40px;height:40px"/></div>
+      <div class="box on-light"><img src="assets/logo-mark.png" alt="" style="width:80px;height:80px"/></div>
+      <div class="box on-dark"><img src="assets/logo-mark.png" alt="" style="width:80px;height:80px"/></div>
+      <div class="box on-dark" style="padding:20px 28px;">
+        <span style="display:flex;align-items:center;gap:10px;">
+          <img src="assets/logo-mark.png" alt="" style="width:34px;height:34px"/>
+          <span style="font-family:Georgia,serif;font-weight:bold;font-size:19px;color:#fff;">The Talent <span style="color:var(--gold-light)">School</span></span>
+        </span>
+      </div>
+    </div>
+    <p><b>Clear space:</b> leave at least half the mark's height as empty space on every side. <b>Minimum size:</b> 24px — below that, drop the inner rule/diamond detail (see the favicon version).</p>
+    <p><b>Don't:</b></p>
+    <div class="dont-row">
+      <div class="box on-light"><img src="assets/logo-mark.png" alt="" style="width:70px;height:70px;filter:grayscale(1)"/></div>
+      <div class="box on-light"><img src="assets/logo-mark.png" alt="" style="width:120px;height:60px"/></div>
+      <div class="box" style="background:#e8c9b9;padding:20px;"><img src="assets/logo-mark.png" alt="" style="width:70px;height:70px"/></div>
+    </div>
+    <p class="sub">Left to right: don't desaturate it, don't stretch it, don't place it on a clashing background colour.</p>
+  </div>
+
+  <div class="doc-section">
+    <h2>Colour palette</h2>
+    <p>Two-tone brand (Harbor Navy + Antique Gold), one warm secondary accent (Spiced Terracotta) used sparingly for F&amp;B warmth, plus neutrals and semantic colours for forms.</p>
+
+    <h3 style="margin-top:28px;">Primary — Harbor Navy</h3>
+    <div class="swatch-grid">
+      <div class="swatch"><div class="chip" style="background:#1B2A2F"></div><div class="meta"><b>Harbor Navy</b><code>#1B2A2F</code><span class="use">Backgrounds, header, footer, headings</span></div></div>
+      <div class="swatch"><div class="chip" style="background:#24383F"></div><div class="meta"><b>Harbor Navy, deep</b><code>#24383F</code><span class="use">Gradient partner for Harbor Navy</span></div></div>
+      <div class="swatch"><div class="chip" style="background:#2D4650"></div><div class="meta"><b>Harbor Navy, tint</b><code>#2D4650</code><span class="use">Hero gradient endpoint</span></div></div>
+    </div>
+
+    <h3 style="margin-top:28px;">Accent — Antique Gold</h3>
+    <div class="swatch-grid">
+      <div class="swatch"><div class="chip" style="background:#B8863A"></div><div class="meta"><b>Antique Gold</b><code>#B8863A</code><span class="use">Primary buttons, links on dark, logo border</span></div></div>
+      <div class="swatch"><div class="chip" style="background:#E9D4AD"></div><div class="meta"><b>Champagne</b><code>#E9D4AD</code><span class="use">Gold on dark backgrounds, eyebrow text</span></div></div>
+      <div class="swatch"><div class="chip" style="background:#8F6526"></div><div class="meta"><b>Antique Gold, dark</b><code>#8F6526</code><span class="use">Hover/active states for gold elements</span></div></div>
+    </div>
+
+    <h3 style="margin-top:28px;">Secondary accent — Spiced Terracotta</h3>
+    <div class="swatch-grid">
+      <div class="swatch"><div class="chip" style="background:#B5563A"></div><div class="meta"><b>Spiced Terracotta</b><code>#B5563A</code><span class="use">One accent per page max — hero glow, field errors, "new" tags</span></div></div>
+      <div class="swatch"><div class="chip" style="background:#E8C9B9"></div><div class="meta"><b>Terracotta, light</b><code>#E8C9B9</code><span class="use">Tinted backgrounds for terracotta callouts</span></div></div>
+    </div>
+
+    <h3 style="margin-top:28px;">Neutrals</h3>
+    <div class="swatch-grid">
+      <div class="swatch"><div class="chip" style="background:#FAF7F2"></div><div class="meta"><b>Linen Cream</b><code>#FAF7F2</code><span class="use">Page background</span></div></div>
+      <div class="swatch"><div class="chip" style="background:#FFFFFF"></div><div class="meta"><b>Surface</b><code>#FFFFFF</code><span class="use">Cards, form fields</span></div></div>
+      <div class="swatch"><div class="chip" style="background:#E7E1D6"></div><div class="meta"><b>Line</b><code>#E7E1D6</code><span class="use">Borders, dividers</span></div></div>
+      <div class="swatch"><div class="chip" style="background:#1C1B1A"></div><div class="meta"><b>Ink</b><code>#1C1B1A</code><span class="use">Body text (implicit, via headings)</span></div></div>
+      <div class="swatch"><div class="chip" style="background:#5A5650"></div><div class="meta"><b>Ink, muted</b><code>#5A5650</code><span class="use">Paragraph text</span></div></div>
+    </div>
+
+    <h3 style="margin-top:28px;">Semantic (forms)</h3>
+    <div class="swatch-grid">
+      <div class="swatch"><div class="chip" style="background:#E4F3E8"></div><div class="meta"><b>Success</b><code>#E4F3E8 / #205C35</code><span class="use">Form success banner</span></div></div>
+      <div class="swatch"><div class="chip" style="background:#FBE9E7"></div><div class="meta"><b>Error</b><code>#FBE9E7 / #8A2C22</code><span class="use">Form error banner</span></div></div>
+    </div>
+  </div>
+
+  <div class="doc-section">
+    <h2>Typography</h2>
+    <p>Serif for headings (authority, "school"), system sans for body text (clean, readable, no extra font loading).</p>
+    <div class="type-row"><div class="label">H1</div><h1 style="margin:0;">We sharpen hospitality skills</h1></div>
+    <div class="type-row"><div class="label">H2</div><h2 style="margin:0;">Two ways we work with your team</h2></div>
+    <div class="type-row"><div class="label">H3</div><h3 style="margin:0;">F&amp;B Service Excellence</h3></div>
+    <div class="type-row"><div class="label">Body</div><p style="margin:0;">Practical, hands-on sessions for hotel and restaurant teams — not lecture-style theory.</p></div>
+    <div class="type-row"><div class="label">Eyebrow</div><div class="eyebrow" style="color:var(--gold)">HOSPITALITY TRAINING &amp; CONSULTING</div></div>
+    <p class="sub" style="margin-top:14px;">Headings: <code class="inline">Georgia, "Times New Roman", serif</code>. Body: <code class="inline">"Segoe UI", Arial, Helvetica, sans-serif</code>.</p>
+  </div>
+
+  <div class="doc-section">
+    <h2>Buttons</h2>
+    <div class="hero-actions" style="margin-top:16px;">
+      <a class="btn primary" href="#">Primary action</a>
+      <a class="btn ghost" href="#" style="color:var(--navy);border-color:var(--navy)">Ghost action (on light)</a>
+    </div>
+    <p class="sub" style="margin-top:14px;">Primary: gold fill, used once per section for the main call to action. Ghost: outline only, for a secondary action alongside it.</p>
+  </div>
+
+  <div class="doc-section">
+    <h2>Cards &amp; icons</h2>
+    <div class="grid cols-3">
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg></div>
+        <h3>Card title</h3>
+        <p>Card body copy sits here, in the muted ink colour.</p>
+      </div>
+    </div>
+    <p class="sub" style="margin-top:14px;">Icons: simple stroke-only line icons, 24×24 viewBox, 1.8 stroke-width, rounded caps/joins, no fill except small accent shapes (e.g. the compass dot). Icon colour is Champagne on a Harbor Navy tile.</p>
+  </div>
+
+  <div class="doc-section">
+    <h2>Spacing &amp; shape</h2>
+    <p><b>Corner radius:</b> <code class="inline">14px</code> for cards and buttons use a full pill (<code class="inline">999px</code>). <b>Card shadow:</b> <code class="inline">0 10px 30px rgba(27,42,47,0.08)</code>, lifting to a stronger shadow with a 5px rise on hover. <b>Section padding:</b> <code class="inline">72px</code> top/bottom on desktop.</p>
+  </div>
+
+</div>
+
+<footer class="site">
+  <div class="container">
+    <div class="fcol">
+      <h3>The Talent School</h3>
+      <p>Internal brand reference. Not linked from the main site navigation.</p>
+    </div>
+  </div>
+  <div class="container legal-row">
+    <div>© <span id="y"></span> The Talent School.</div>
+  </div>
+</footer>
+
+<script src="assets/script.js" defer></script>
+</body>
+</html>
