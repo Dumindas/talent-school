@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Services — The Talent School</title>
+<meta name="description" content="Corporate hospitality training workshops and consulting services, specialising in Food &amp; Beverage." />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="site">
+  <div class="container">
+    <a class="brand" href="index.html">
+      <span class="mark">TS</span>
+      <span class="name">The Talent <span>School</span></span>
+    </a>
+    <nav class="main">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html" class="active">Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button class="menu-toggle" type="button" onclick="document.querySelector('nav.main').classList.toggle('open')">Menu</button>
+  </div>
+</header>
+
+<section class="hero" style="padding: 60px 0 70px;">
+  <div class="container">
+    <div class="eyebrow">Services</div>
+    <h1>Training and consulting built around Food &amp; Beverage.</h1>
+    <p class="lead">
+      Choose a one-off workshop to sharpen a specific skill, or a consulting engagement
+      to build a lasting standard across your team.
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Corporate Training Workshops</div>
+      <h2>Hands-on sessions for your team</h2>
+    </div>
+    <div class="grid cols-3">
+      <div class="card">
+        <div class="icon">🍽</div>
+        <h3>F&amp;B Service Excellence</h3>
+        <p>Table service sequence, upselling, guest recovery, and the details that define a premium dining experience.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🍸</div>
+        <h3>Bartending &amp; Beverage Craft</h3>
+        <p>Cocktail fundamentals, mocktails, coffee and beverage presentation for bar and F&amp;B teams.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🤝</div>
+        <h3>Guest Interaction &amp; Grooming</h3>
+        <p>Communication, body language, grooming standards and first-impression skills for front-line staff.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🧭</div>
+        <h3>New Team Onboarding</h3>
+        <p>Structured onboarding for new joiners, so service standards are consistent from day one.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🎯</div>
+        <h3>Refresher Workshops</h3>
+        <p>Short, focused sessions to re-sharpen an existing team's standards before a busy season or audit.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🗣</div>
+        <h3>Train-the-Trainer</h3>
+        <p>Equip your own senior staff to deliver and sustain these standards internally after we leave.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Hospitality Consulting</div>
+      <h2>For teams building a lasting standard</h2>
+    </div>
+    <div class="grid cols-2">
+      <div class="card">
+        <h3>Service Standards Audit</h3>
+        <p>An on-the-floor assessment of current F&amp;B service standards, with a clear, practical report on what to fix first.</p>
+      </div>
+      <div class="card">
+        <h3>Training Needs Analysis</h3>
+        <p>Identify exactly where your team's skill gaps are, before investing in a training programme.</p>
+      </div>
+      <div class="card">
+        <h3>Curriculum &amp; SOP Design</h3>
+        <p>Custom training curriculum and standard operating procedures, built around your property and brand.</p>
+      </div>
+      <div class="card">
+        <h3>Trainer Coaching</h3>
+        <p>Coaching and certification support for your in-house trainers, so standards stick after we're gone.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Not sure what you need?</h2>
+    <p>Tell us about your team and we'll recommend the right starting point.</p>
+    <a class="btn primary" href="contact.html">Request a proposal</a>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="container">
+    <div class="fcol">
+      <h3>The Talent School</h3>
+      <p>Corporate hospitality training &amp; consulting, specialising in Food &amp; Beverage.</p>
+    </div>
+    <div class="fcol">
+      <h3>Explore</h3>
+      <p><a href="about.html">About</a><br/><a href="services.html">Services</a><br/><a href="contact.html">Contact</a></p>
+    </div>
+  </div>
+  <div class="container legal-row">
+    <div>© <span id="y"></span> The Talent School. All rights reserved.</div>
+  </div>
+</footer>
+
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>

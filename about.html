@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>About — The Talent School</title>
+<meta name="description" content="About The Talent School — hospitality training and consulting." />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="site">
+  <div class="container">
+    <a class="brand" href="index.html">
+      <span class="mark">TS</span>
+      <span class="name">The Talent <span>School</span></span>
+    </a>
+    <nav class="main">
+      <a href="index.html">Home</a>
+      <a href="about.html" class="active">About</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button class="menu-toggle" type="button" onclick="document.querySelector('nav.main').classList.toggle('open')">Menu</button>
+  </div>
+</header>
+
+<section class="hero" style="padding: 60px 0 70px;">
+  <div class="container">
+    <div class="eyebrow">About us</div>
+    <h1>A platform for hospitality students and professionals.</h1>
+    <p class="lead">
+      The Talent School exists to sharpen the skills that make hospitality feel
+      effortless to the guest — built by people who have spent years on the floor and
+      in the training room, not just the classroom.
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="grid cols-2">
+      <div>
+        <h2>Our story</h2>
+        <p>
+          The Talent School began as a way to share practical, hands-on hospitality skills
+          — cocktail craft, guest service, grooming, and the small details that separate
+          good service from forgettable service — with students and working professionals alike.
+        </p>
+        <p>
+          What started as short training clips and sessions has grown into a dedicated
+          training and consulting practice, working directly with hotel and F&amp;B teams
+          who want their people to perform at a genuinely professional standard.
+        </p>
+      </div>
+      <div>
+        <h2>The person behind it</h2>
+        <p>
+          Our lead trainer brings extensive Learning &amp; Development experience from
+          leading hotel brands, with a specialist focus on Food &amp; Beverage service —
+          designing and delivering corporate training programmes, curriculum, and service
+          standards for hospitality teams.
+        </p>
+        <p>
+          <em>Note: replace this paragraph with the exact bio, credentials and
+          career highlights you're comfortable publishing.</em>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">What guides us</div>
+      <h2>How we work</h2>
+    </div>
+    <div class="grid cols-3">
+      <div class="card">
+        <h3>Practical, not theoretical</h3>
+        <p>Every session is built around real floor scenarios your team will actually face.</p>
+      </div>
+      <div class="card">
+        <h3>Built for retention</h3>
+        <p>Skills practised until they're instinct, not a one-time briefing that's forgotten by Monday.</p>
+      </div>
+      <div class="card">
+        <h3>Tailored to your team</h3>
+        <p>No off-the-shelf deck — every workshop is shaped around your property and standards.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Ready to raise the standard?</h2>
+    <p>Let's talk about what your team needs.</p>
+    <a class="btn primary" href="contact.html">Get in touch</a>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="container">
+    <div class="fcol">
+      <h3>The Talent School</h3>
+      <p>Corporate hospitality training &amp; consulting, specialising in Food &amp; Beverage.</p>
+    </div>
+    <div class="fcol">
+      <h3>Explore</h3>
+      <p><a href="about.html">About</a><br/><a href="services.html">Services</a><br/><a href="contact.html">Contact</a></p>
+    </div>
+  </div>
+  <div class="container legal-row">
+    <div>© <span id="y"></span> The Talent School. All rights reserved.</div>
+  </div>
+</footer>
+
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>

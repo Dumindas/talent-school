@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Contact — The Talent School</title>
+<meta name="description" content="Get in touch with The Talent School about training or consulting for your team." />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="site">
+  <div class="container">
+    <a class="brand" href="index.html">
+      <span class="mark">TS</span>
+      <span class="name">The Talent <span>School</span></span>
+    </a>
+    <nav class="main">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+    <button class="menu-toggle" type="button" onclick="document.querySelector('nav.main').classList.toggle('open')">Menu</button>
+  </div>
+</header>
+
+<section class="hero" style="padding: 60px 0 70px;">
+  <div class="container">
+    <div class="eyebrow">Contact</div>
+    <h1>Let's talk about your team.</h1>
+    <p class="lead">
+      Tell us a little about your property, your team and what you're looking to improve —
+      we'll get back to you with a recommended starting point.
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="grid cols-2">
+      <div>
+        <div data-fs-success class="note-success"></div>
+        <div data-fs-error class="note-error"></div>
+        <form id="contact-form" class="contact" action="https://formspree.io/f/xaejjkny" method="POST">
+          <div class="fld">
+            <label for="name">Name</label>
+            <input id="name" name="name" data-fs-field required />
+            <span data-fs-error="name" class="field-error"></span>
+          </div>
+          <div class="fld">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" data-fs-field required />
+            <span data-fs-error="email" class="field-error"></span>
+          </div>
+          <div class="fld">
+            <label for="property">Hotel / company (optional)</label>
+            <input id="property" name="property" data-fs-field />
+          </div>
+          <div class="fld">
+            <label for="interest">What are you interested in?</label>
+            <select id="interest" name="interest" data-fs-field>
+              <option>Corporate training workshop</option>
+              <option>Hospitality consulting</option>
+              <option>Not sure yet</option>
+            </select>
+          </div>
+          <div class="fld">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" data-fs-field required></textarea>
+            <span data-fs-error="message" class="field-error"></span>
+          </div>
+          <button class="btn primary" type="submit" data-fs-submit-btn style="justify-self: start;">Send message</button>
+          <p class="form-note">We usually reply within 1–2 business days.</p>
+        </form>
+      </div>
+      <div>
+        <h2>Other ways to reach us</h2>
+        <p>Prefer social media? Follow along and send a message there.</p>
+        <div class="social-row">
+          <a href="https://www.youtube.com/@Vethmi" target="_blank" rel="noopener">▶ YouTube</a>
+          <a href="#" target="_blank" rel="noopener">👍 Facebook</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="container">
+    <div class="fcol">
+      <h3>The Talent School</h3>
+      <p>Corporate hospitality training &amp; consulting, specialising in Food &amp; Beverage.</p>
+    </div>
+    <div class="fcol">
+      <h3>Explore</h3>
+      <p><a href="about.html">About</a><br/><a href="services.html">Services</a><br/><a href="contact.html">Contact</a></p>
+    </div>
+  </div>
+  <div class="container legal-row">
+    <div>© <span id="y"></span> The Talent School. All rights reserved.</div>
+  </div>
+</footer>
+
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+<script>
+  window.formspree = window.formspree || function () { (formspree.q = formspree.q || []).push(arguments); };
+  formspree('initForm', { formElement: '#contact-form', formId: 'xaejjkny' });
+</script>
+<script src="https://unpkg.com/@formspree/ajax@1" defer></script>
+</body>
+</html>
