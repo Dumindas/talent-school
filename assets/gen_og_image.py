@@ -55,7 +55,7 @@ draw.text((88, 275), "The Talent School", font=serif_bold, fill=CREAM)
 
 # Subtitle
 draw.text((90, 400), "Corporate training & consulting", font=sans, fill=(217, 212, 200))
-draw.text((90, 450), "specialising in Food & Beverage.", font=sans, fill=(217, 212, 200))
+draw.text((90, 450), "across every department of the hotel.", font=sans, fill=(217, 212, 200))
 
 out = os.path.join(os.path.dirname(__file__), "og-image.png")
 img.save(out, "PNG")
